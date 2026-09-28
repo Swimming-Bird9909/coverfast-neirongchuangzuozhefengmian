@@ -366,9 +366,10 @@ function platformSelectLabel(
   t: ReturnType<typeof useTranslations>,
   id: string
 ) {
+  const translate = t as (key: string) => string;
   const platform = PLATFORM_LIST.find((item) => item.id === id);
-  if (!platform) return t("generate.platform");
-  return `${t(`platforms.${platform.id}.shortName`)} · ${platform.ratio} · ${platform.width}×${platform.height}`;
+  if (!platform) return translate("generate.platform");
+  return `${translate(`platforms.${platform.id}.shortName`)} · ${platform.ratio} · ${platform.width}×${platform.height}`;
 }
 
 function styleSelectLabel(
@@ -376,11 +377,12 @@ function styleSelectLabel(
   id: string,
   showMemberLock: boolean
 ) {
+  const translate = t as (key: string) => string;
   const style = STYLE_LIST.find((item) => item.id === id);
-  if (!style) return t("generate.style");
-  const name = t(`styles.${style.id}.name`);
+  if (!style) return translate("generate.style");
+  const name = translate(`styles.${style.id}.name`);
   if (showMemberLock && !canUseStyle(style.id)) {
-    return `${name}${t("generate.styleMember")}`;
+    return `${name}${translate("generate.styleMember")}`;
   }
   return name;
 }

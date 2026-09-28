@@ -259,14 +259,18 @@ function platformSelectLabel(
   t: ReturnType<typeof useTranslations>,
   id: string
 ) {
+  const translate = t as (key: string) => string;
   const platform = PLATFORM_LIST.find((item) => item.id === id);
-  return platform ? t(`platforms.${platform.id}.shortName`) : t("workbench.platform");
+  return platform
+    ? translate(`platforms.${platform.id}.shortName`)
+    : translate("workbench.platform");
 }
 
 function styleSelectLabel(
   t: ReturnType<typeof useTranslations>,
   id: string
 ) {
+  const translate = t as (key: string) => string;
   const style = STYLE_LIST.find((item) => item.id === id);
-  return style ? t(`styles.${style.id}.name`) : t("workbench.style");
+  return style ? translate(`styles.${style.id}.name`) : translate("workbench.style");
 }
