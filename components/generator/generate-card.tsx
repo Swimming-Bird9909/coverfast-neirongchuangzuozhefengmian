@@ -206,11 +206,7 @@ export function GenerateCard({
             }}
           >
             <SelectTrigger className="w-full">
-              <SelectValue>
-                {(value: string | null) =>
-                  value ? platformSelectLabel(t, value) : null
-                }
-              </SelectValue>
+              <SelectValue>{platformSelectLabel(t, platformId)}</SelectValue>
             </SelectTrigger>
             <SelectContent>
               {PLATFORM_LIST.map((p) => (
@@ -230,11 +226,7 @@ export function GenerateCard({
             }}
           >
             <SelectTrigger className="w-full">
-              <SelectValue>
-                {(value: string | null) =>
-                  value ? styleSelectLabel(t, value, true) : null
-                }
-              </SelectValue>
+              <SelectValue>{styleSelectLabel(t, styleId, true)}</SelectValue>
             </SelectTrigger>
             <SelectContent>
               {STYLE_LIST.map((s) => (
@@ -375,7 +367,7 @@ function platformSelectLabel(
   id: string
 ) {
   const platform = PLATFORM_LIST.find((item) => item.id === id);
-  if (!platform) return id;
+  if (!platform) return t("generate.platform");
   return `${t(`platforms.${platform.id}.shortName`)} · ${platform.ratio} · ${platform.width}×${platform.height}`;
 }
 
@@ -385,7 +377,7 @@ function styleSelectLabel(
   showMemberLock: boolean
 ) {
   const style = STYLE_LIST.find((item) => item.id === id);
-  if (!style) return id;
+  if (!style) return t("generate.style");
   const name = t(`styles.${style.id}.name`);
   if (showMemberLock && !canUseStyle(style.id)) {
     return `${name}${t("generate.styleMember")}`;

@@ -160,11 +160,7 @@ export function Workbench({ asset }: { asset: CoverAsset }) {
               }}
             >
               <SelectTrigger className="w-full">
-                <SelectValue>
-                  {(value: string | null) =>
-                    value ? t(`platforms.${value}.shortName`) : null
-                  }
-                </SelectValue>
+                <SelectValue>{platformSelectLabel(t, asset.platformId)}</SelectValue>
               </SelectTrigger>
               <SelectContent>
                 {PLATFORM_LIST.map((p) => (
@@ -189,11 +185,7 @@ export function Workbench({ asset }: { asset: CoverAsset }) {
               }}
             >
               <SelectTrigger className="w-full">
-                <SelectValue>
-                  {(value: string | null) =>
-                    value ? t(`styles.${value}.name`) : null
-                  }
-                </SelectValue>
+                <SelectValue>{styleSelectLabel(t, asset.styleId)}</SelectValue>
               </SelectTrigger>
               <SelectContent>
                 {STYLE_LIST.map((s) => (
@@ -261,4 +253,20 @@ export function Workbench({ asset }: { asset: CoverAsset }) {
       </div>
     </div>
   );
+}
+
+function platformSelectLabel(
+  t: ReturnType<typeof useTranslations>,
+  id: string
+) {
+  const platform = PLATFORM_LIST.find((item) => item.id === id);
+  return platform ? t(`platforms.${platform.id}.shortName`) : t("workbench.platform");
+}
+
+function styleSelectLabel(
+  t: ReturnType<typeof useTranslations>,
+  id: string
+) {
+  const style = STYLE_LIST.find((item) => item.id === id);
+  return style ? t(`styles.${style.id}.name`) : t("workbench.style");
 }
