@@ -479,7 +479,8 @@
     "imageProcess": "Nie udało się przetworzyć obrazu",
     "imageLoad": "Nie udało się wczytać zdjęcia wzorcowego",
     "canvas": "Ta przeglądarka nie może eksportować z płótna",
-    "payment": "Nie znaleziono oczekującej płatności"
+    "payment": "Nie znaleziono oczekującej płatności",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "to",

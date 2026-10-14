@@ -479,7 +479,8 @@
     "imageProcess": "छवि प्रशोधन गर्न सकिएन",
     "imageLoad": "सन्दर्भ छवि लोड गर्न सकिएन",
     "canvas": "यो ब्राउजरले क्यानभासबाट निर्यात गर्न सक्दैन",
-    "payment": "बाँकी भुक्तानी भेटिएन"
+    "payment": "बाँकी भुक्तानी भेटिएन",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "यो",

@@ -479,7 +479,8 @@
     "imageProcess": "Görüntü işlenemedi",
     "imageLoad": "Referans görüntü yüklenemedi",
     "canvas": "Bu tarayıcı tuvalden dışa aktaramaz",
-    "payment": "Bekleyen ödeme bulunamadı"
+    "payment": "Bekleyen ödeme bulunamadı",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "bu",

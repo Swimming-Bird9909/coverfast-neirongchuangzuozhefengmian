@@ -16,6 +16,7 @@ interface CoverCanvasProps {
     | "styleId"
     | "mode"
     | "imageDataUrl"
+    | "backgroundUrl"
     | "quality"
     | "titleScale"
   >;
@@ -38,6 +39,9 @@ export function CoverCanvas({
   const platform = PLATFORMS[asset.platformId];
   const style = COVER_STYLES[asset.styleId];
   const accent = brandColor || style.accent;
+  const userPhoto = asset.mode === "image" ? asset.imageDataUrl : undefined;
+  const aiBackground = !userPhoto ? asset.backgroundUrl : undefined;
+  const photo = userPhoto || aiBackground;
   const landscape = platform.width / platform.height > 1.4;
   const isPoster = asset.styleId === "poster";
   const scale = asset.titleScale ?? 1;
@@ -74,22 +78,26 @@ export function CoverCanvas({
           background: `linear-gradient(135deg, ${style.gradient[0]}, ${style.gradient[1]})`,
         }}
       />
-      {asset.mode === "image" && asset.imageDataUrl ? (
+      {photo ? (
         <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={asset.imageDataUrl}
+            src={photo}
             alt=""
             className="absolute inset-0 size-full object-cover"
           />
           <div
             className="absolute inset-0"
-            style={{ background: `rgba(6,8,14,${style.overlay})` }}
+            style={{
+              background: aiBackground
+                ? `linear-gradient(to top, rgba(6,8,14,0.62), rgba(6,8,14,${Math.min(style.overlay, 0.34)}) 42%, rgba(6,8,14,0.2))`
+                : `rgba(6,8,14,${style.overlay})`,
+            }}
           />
         </>
       ) : null}
 
-      {style.pattern === "orbs" ? (
+      {aiBackground ? null : style.pattern === "orbs" ? (
         <>
           <div
             className="absolute -top-[10%] -left-[8%] size-[55%] rounded-full blur-2xl"

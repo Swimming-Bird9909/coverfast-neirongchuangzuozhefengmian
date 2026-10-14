@@ -14,7 +14,7 @@ function wait(ms: number) {
 
 export const LocalTemplateProvider: CoverProvider = {
   async generate(input: CoverGenerateInput): Promise<{ asset: CoverAsset }> {
-    await wait(input.batch ? 1400 : 900);
+    if (!input.skipDelay) await wait(input.batch ? 1400 : 900);
     const copy = generateCopyPack(input.topic, input.platformId);
     const asset: CoverAsset = {
       id: uid("cv"),

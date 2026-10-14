@@ -479,7 +479,8 @@
     "imageProcess": "Kuvaa ei voitu käsitellä",
     "imageLoad": "Viitekuvaa ei voitu ladata",
     "canvas": "Tämä selain ei voi viedä kankaalta",
-    "payment": "Odottavaa maksua ei löytynyt"
+    "payment": "Odottavaa maksua ei löytynyt",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "tämä",

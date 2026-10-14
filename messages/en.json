@@ -479,7 +479,8 @@
     "imageProcess": "Could not process the image",
     "imageLoad": "Could not load the reference image",
     "canvas": "This browser cannot export from canvas",
-    "payment": "No pending payment was found"
+    "payment": "No pending payment was found",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "this",

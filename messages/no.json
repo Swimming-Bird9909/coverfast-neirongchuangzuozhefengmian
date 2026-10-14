@@ -479,7 +479,8 @@
     "imageProcess": "Kunne ikke behandle bildet",
     "imageLoad": "Kunne ikke laste referansebildet",
     "canvas": "Denne nettleseren kan ikke eksportere fra lerretet",
-    "payment": "Ingen ventende betaling ble funnet"
+    "payment": "Ingen ventende betaling ble funnet",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "dette",

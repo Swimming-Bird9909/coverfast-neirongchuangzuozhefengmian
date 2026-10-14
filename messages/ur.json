@@ -479,7 +479,8 @@
     "imageProcess": "تصویر پر عمل نہیں ہو سکا",
     "imageLoad": "حوالہ تصویر کھل نہیں سکی",
     "canvas": "یہ متصفح تختہ سے برآمد نہیں کر سکتا",
-    "payment": "کوئی زیر التوا ادائیگی نہیں ملی"
+    "payment": "کوئی زیر التوا ادائیگی نہیں ملی",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "یہ",

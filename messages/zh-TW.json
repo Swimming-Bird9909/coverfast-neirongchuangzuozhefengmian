@@ -479,7 +479,8 @@
     "imageProcess": "無法處理圖片",
     "imageLoad": "參考圖載入失敗",
     "canvas": "目前瀏覽器不支援畫布匯出",
-    "payment": "找不到待付款訂單"
+    "payment": "找不到待付款訂單",
+    "unsafe": "這個主題不適合公開封面，請換一個描述"
   },
   "copy": {
     "untitledTopic": "這件事",

@@ -4,6 +4,7 @@ import { estimateCredits } from "@/lib/billing/credits";
 import { PLANS } from "@/lib/billing/plans";
 import { appError } from "@/lib/app-error";
 import { tRuntime } from "@/i18n/runtime";
+import { obtainBackground } from "@/lib/generations/client";
 import { LocalTemplateProvider } from "@/lib/providers/local-template";
 import type {
   BillingCycle,
@@ -347,6 +348,9 @@ export async function generateCover(input: CoverGenerateInput): Promise<CoverAss
     throw appError("credits", cost);
   }
 
+  const balance = store.user.credits;
+  const userId = store.user.id;
+  const userPlan = store.user.plan;
   store = {
     ...store,
     generating: store.generating + 1,
@@ -355,15 +359,36 @@ export async function generateCover(input: CoverGenerateInput): Promise<CoverAss
   emit();
 
   try {
+    const brandColor =
+      plan.brandColors && input.brandColor
+        ? input.brandColor
+        : plan.brandColors
+          ? store.user.brandColor
+          : undefined;
+    const background = await obtainBackground({
+      userId,
+      plan: userPlan,
+      credits: balance,
+      topic: input.topic,
+      styleId: input.styleId,
+      platformId: input.platformId,
+      quality: input.quality,
+      batch: input.batch,
+      mode: input.mode,
+      brandColor,
+    });
     const { asset } = await LocalTemplateProvider.generate({
       ...input,
-      brandColor:
-        plan.brandColors && input.brandColor
-          ? input.brandColor
-          : plan.brandColors
-            ? store.user.brandColor
-            : undefined,
+      brandColor,
+      skipDelay: background.kind === "image",
     });
+    if (background.kind === "image") {
+      asset.backgroundUrl = background.path;
+      asset.backgroundProvider = "fal-qwen";
+      asset.backgroundModel = background.model;
+      asset.backgroundSeed = background.seed;
+      asset.generationId = background.id;
+    }
     store = { ...store, assets: [asset, ...store.assets] };
     emit();
     return asset;

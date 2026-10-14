@@ -479,7 +479,8 @@
     "imageProcess": "Kunne ikke behandle billedet",
     "imageLoad": "Kunne ikke indlæse referencebilledet",
     "canvas": "Denne webbrowser kan ikke eksportere fra lærredet",
-    "payment": "Ingen afventende betaling blev fundet"
+    "payment": "Ingen afventende betaling blev fundet",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "dette",

@@ -479,7 +479,8 @@
     "imageProcess": "Kunde inte bearbeta bilden",
     "imageLoad": "Kunde inte ladda referensbilden",
     "canvas": "Den här webbläsaren kan inte exportera från duken",
-    "payment": "Ingen väntande betalning hittades"
+    "payment": "Ingen väntande betalning hittades",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "detta",

@@ -479,7 +479,8 @@
     "imageProcess": "Tidak dapat memproses gambar",
     "imageLoad": "Tidak dapat memuat gambar acuan",
     "canvas": "Peramban ini tidak dapat mengekspor dari kanvas",
-    "payment": "Tidak ada pembayaran tertunda yang ditemukan"
+    "payment": "Tidak ada pembayaran tertunda yang ditemukan",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "ini",

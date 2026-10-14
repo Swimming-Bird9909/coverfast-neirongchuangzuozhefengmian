@@ -479,7 +479,8 @@
     "imageProcess": "无法处理图片",
     "imageLoad": "参考图加载失败",
     "canvas": "当前浏览器不支持画布导出",
-    "payment": "找不到待支付订单"
+    "payment": "找不到待支付订单",
+    "unsafe": "这个主题不适合公开封面，请换一个描述"
   },
   "copy": {
     "untitledTopic": "这件事",

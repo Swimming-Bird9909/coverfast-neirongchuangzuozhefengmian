@@ -479,7 +479,8 @@
     "imageProcess": "Tidak dapat memproses imej",
     "imageLoad": "Tidak dapat memuatkan imej rujukan",
     "canvas": "Pelayar ini tidak dapat mengeksport daripada kanvas",
-    "payment": "Tiada bayaran tertunda dijumpai"
+    "payment": "Tiada bayaran tertunda dijumpai",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "ini",

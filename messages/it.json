@@ -479,7 +479,8 @@
     "imageProcess": "Impossibile elaborare l’immagine",
     "imageLoad": "Impossibile caricare l’immagine di riferimento",
     "canvas": "Questo browser non può esportare dalla tela",
-    "payment": "Nessun pagamento in sospeso trovato"
+    "payment": "Nessun pagamento in sospeso trovato",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "questo",

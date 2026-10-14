@@ -479,7 +479,8 @@
     "imageProcess": "画像を処理できませんでした",
     "imageLoad": "参考画像を読み込めませんでした",
     "canvas": "このブラウザではキャンバスから書き出せません",
-    "payment": "保留中の支払いが見つかりません"
+    "payment": "保留中の支払いが見つかりません",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "これ",

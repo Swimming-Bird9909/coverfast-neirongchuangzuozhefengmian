@@ -479,7 +479,8 @@
     "imageProcess": "ఇమేజ్‌ను ప్రాసెస్ చేయలేకపోయాం",
     "imageLoad": "రిఫరెన్స్ ఇమేజ్ లోడ్ చేయలేకపోయాం",
     "canvas": "ఈ బ్రౌజర్ కాన్వాస్ నుంచి ఎగుమతి చేయలేదు",
-    "payment": "పెండింగ్ చెల్లింపు కనబడలేదు"
+    "payment": "పెండింగ్ చెల్లింపు కనబడలేదు",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "ఇది",

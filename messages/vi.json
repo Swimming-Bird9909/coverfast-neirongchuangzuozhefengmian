@@ -479,7 +479,8 @@
     "imageProcess": "Không xử lý được ảnh",
     "imageLoad": "Không tải được ảnh mẫu",
     "canvas": "Trình duyệt này không xuất được từ khung vẽ",
-    "payment": "Không tìm thấy khoản thanh toán đang chờ"
+    "payment": "Không tìm thấy khoản thanh toán đang chờ",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "điều này",

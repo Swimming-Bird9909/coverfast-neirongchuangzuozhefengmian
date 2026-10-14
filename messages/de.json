@@ -479,7 +479,8 @@
     "imageProcess": "Bild konnte nicht verarbeitet werden",
     "imageLoad": "Referenzbild konnte nicht geladen werden",
     "canvas": "Dieser Browser kann nicht von der Leinwand exportieren",
-    "payment": "Keine ausstehende Zahlung gefunden"
+    "payment": "Keine ausstehende Zahlung gefunden",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "das",

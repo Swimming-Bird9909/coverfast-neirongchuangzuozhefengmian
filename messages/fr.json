@@ -479,7 +479,8 @@
     "imageProcess": "Impossible de traiter l’image",
     "imageLoad": "Impossible de charger l’image de référence",
     "canvas": "Ce navigateur ne peut pas exporter depuis le canevas",
-    "payment": "Aucun paiement en attente n’a été trouvé"
+    "payment": "Aucun paiement en attente n’a été trouvé",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "ça",

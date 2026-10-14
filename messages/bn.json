@@ -479,7 +479,8 @@
     "imageProcess": "ছবি প্রক্রিয়া করা যায়নি",
     "imageLoad": "রেফারেন্স ছবি লোড করা যায়নি",
     "canvas": "এই ব্রাউজার ক্যানভাস থেকে এক্সপোর্ট করতে পারে না",
-    "payment": "কোনো অপেক্ষমাণ পেমেন্ট পাওয়া যায়নি"
+    "payment": "কোনো অপেক্ষমাণ পেমেন্ট পাওয়া যায়নি",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "এটি",

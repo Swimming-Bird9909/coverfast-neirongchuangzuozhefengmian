@@ -479,7 +479,8 @@
     "imageProcess": "이미지를 처리할 수 없습니다",
     "imageLoad": "참고 이미지를 불러올 수 없습니다",
     "canvas": "이 브라우저는 캔버스에서 내보낼 수 없습니다",
-    "payment": "대기 중인 결제를 찾을 수 없습니다"
+    "payment": "대기 중인 결제를 찾을 수 없습니다",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "이것",

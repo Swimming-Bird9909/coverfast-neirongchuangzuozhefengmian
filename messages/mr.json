@@ -479,7 +479,8 @@
     "imageProcess": "प्रतिमा प्रक्रिया करता आली नाही",
     "imageLoad": "संदर्भ प्रतिमा लोड करता आली नाही",
     "canvas": "हा ब्राउझर कॅनव्हासमधून निर्यात करू शकत नाही",
-    "payment": "प्रलंबित पेमेंट सापडले नाही"
+    "payment": "प्रलंबित पेमेंट सापडले नाही",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "हे",

@@ -479,7 +479,8 @@
     "imageProcess": "پردازش تصویر ممکن نشد",
     "imageLoad": "بارگذاری عکس مرجع ممکن نشد",
     "canvas": "این مرورگر نمی‌تواند از بوم صادر کند",
-    "payment": "پرداخت معلقی پیدا نشد"
+    "payment": "پرداخت معلقی پیدا نشد",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "این",

@@ -479,7 +479,8 @@
     "imageProcess": "Beeld kon niet worden verwerkt",
     "imageLoad": "Referentiebeeld kon niet worden geladen",
     "canvas": "Deze browser kan niet exporteren vanaf het tekenvlak",
-    "payment": "Er is geen openstaande betaling gevonden"
+    "payment": "Er is geen openstaande betaling gevonden",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "dit",

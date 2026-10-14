@@ -160,6 +160,7 @@ export async function drawCover(
     | "styleId"
     | "mode"
     | "imageDataUrl"
+    | "backgroundUrl"
     | "quality"
     | "titleScale"
   >,
@@ -179,18 +180,29 @@ export async function drawCover(
   ctx.fillStyle = gradient;
   ctx.fillRect(0, 0, w, h);
 
-  if (asset.mode === "image" && asset.imageDataUrl) {
+  const userPhoto = asset.mode === "image" ? asset.imageDataUrl : undefined;
+  const aiBackground = !userPhoto && asset.backgroundUrl ? asset.backgroundUrl : undefined;
+  const photo = userPhoto || aiBackground;
+  if (photo) {
     try {
-      const img = await loadImage(asset.imageDataUrl);
+      const img = await loadImage(photo);
       drawCoverFit(ctx, img, w, h);
-      ctx.fillStyle = `rgba(6, 8, 14, ${style.overlay})`;
-      ctx.fillRect(0, 0, w, h);
+      if (aiBackground) {
+        const veil = ctx.createLinearGradient(0, h * 0.35, 0, h);
+        veil.addColorStop(0, `rgba(6, 8, 14, ${Math.min(style.overlay, 0.28)})`);
+        veil.addColorStop(1, "rgba(6, 8, 14, 0.62)");
+        ctx.fillStyle = veil;
+        ctx.fillRect(0, 0, w, h);
+      } else {
+        ctx.fillStyle = `rgba(6, 8, 14, ${style.overlay})`;
+        ctx.fillRect(0, 0, w, h);
+      }
     } catch {
       /* keep gradient */
     }
   }
 
-  drawPattern(ctx, w, h, style.pattern, accent);
+  if (!aiBackground) drawPattern(ctx, w, h, style.pattern, accent);
 
   const padX = landscape ? w * 0.045 : w * 0.08;
   const padY = landscape ? h * 0.12 : h * 0.07;

@@ -40,6 +40,12 @@ export interface CoverAsset {
   brandColor?: string;
   batch?: boolean;
   titleScale?: number;
+  /** 同源背景图。模型只负责无文字背景，标题仍由画布叠加。 */
+  backgroundUrl?: string;
+  backgroundProvider?: "local-template" | "fal-qwen";
+  backgroundModel?: string;
+  backgroundSeed?: number;
+  generationId?: string;
 }
 
 export interface LocalAccount {
@@ -85,6 +91,7 @@ export interface CoverGenerateInput {
   quality: Quality;
   brandColor?: string;
   batch?: boolean;
+  skipDelay?: boolean;
 }
 
 export interface CoverGenerateResult {

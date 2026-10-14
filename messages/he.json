@@ -479,7 +479,8 @@
     "imageProcess": "לא ניתן לעבד את התמונה",
     "imageLoad": "לא ניתן לטעון את תמונת הייחוס",
     "canvas": "הדפדפן הזה לא יכול לייצא מהקנבס",
-    "payment": "לא נמצא תשלום ממתין"
+    "payment": "לא נמצא תשלום ממתין",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "זה",

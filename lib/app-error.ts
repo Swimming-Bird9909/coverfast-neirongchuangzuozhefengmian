@@ -14,6 +14,7 @@ export const APP_ERROR = {
   imageLoad: "CF_imageLoad",
   canvas: "CF_canvas",
   payment: "CF_payment",
+  unsafe: "CF_unsafe",
 } as const;
 
 export type AppErrorKey = keyof typeof APP_ERROR;

@@ -479,7 +479,8 @@
     "imageProcess": "படிமத்தைச் செயலாக்க முடியவில்லை",
     "imageLoad": "குறிப்புப் படிமத்தை ஏற்ற முடியவில்லை",
     "canvas": "இந்த உலாவி கேன்வாஸிலிருந்து ஏற்றுமதி செய்ய முடியாது",
-    "payment": "நிலுவையில் கட்டணம் இல்லை"
+    "payment": "நிலுவையில் கட்டணம் இல்லை",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "இது",

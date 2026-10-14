@@ -479,7 +479,8 @@
     "imageProcess": "تعذّر معالجة الصورة",
     "imageLoad": "تعذّر تحميل الصورة المرجعية",
     "canvas": "لا يمكن لهذا المتصفح التصدير من اللوحة",
-    "payment": "لم يُعثر على دفعة معلّقة"
+    "payment": "لم يُعثر على دفعة معلّقة",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "هذا",

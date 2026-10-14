@@ -479,7 +479,8 @@
     "imageProcess": "Не удалось обработать изображение",
     "imageLoad": "Не удалось загрузить исходное изображение",
     "canvas": "Этот браузер не может выгрузить с холста",
-    "payment": "Ожидающий платёж не найден"
+    "payment": "Ожидающий платёж не найден",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "это",

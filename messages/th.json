@@ -479,7 +479,8 @@
     "imageProcess": "ประมวลผลรูปไม่ได้",
     "imageLoad": "โหลดรูปอ้างอิงไม่ได้",
     "canvas": "เบราว์เซอร์นี้ส่งออกจากผ้าใบไม่ได้",
-    "payment": "ไม่พบการชำระเงินที่ค้างอยู่"
+    "payment": "ไม่พบการชำระเงินที่ค้างอยู่",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "เรื่องนี้",

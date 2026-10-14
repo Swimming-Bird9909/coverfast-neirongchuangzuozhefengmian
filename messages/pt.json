@@ -479,7 +479,8 @@
     "imageProcess": "Não foi possível processar a imagem",
     "imageLoad": "Não foi possível carregar a imagem de referência",
     "canvas": "Este navegador não consegue exportar da tela",
-    "payment": "Nenhum pagamento pendente foi encontrado"
+    "payment": "Nenhum pagamento pendente foi encontrado",
+    "unsafe": "This topic can’t be used for a public cover. Try another description."
   },
   "copy": {
     "untitledTopic": "isso",
