@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("changelog");
-  return { title: t("metaTitle"), description: t("metaDescription") };
+  return { alternates: { canonical: "https://coverfast.wezzik.app/changelog" }, title: t("metaTitle"), description: t("metaDescription") };
 }
 
 export default async function ChangelogPage() {

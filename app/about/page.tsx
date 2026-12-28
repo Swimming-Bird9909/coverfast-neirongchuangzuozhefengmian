@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("about");
-  return { title: t("metaTitle"), description: t("metaDescription") };
+  return { alternates: { canonical: "https://coverfast.wezzik.app/about" }, title: { absolute: t("metaTitle") }, description: t("metaDescription") };
 }
 
 export default async function AboutPage() {

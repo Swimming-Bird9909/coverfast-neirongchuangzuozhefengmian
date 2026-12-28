@@ -23,38 +23,38 @@ export function SiteFooter() {
         <div className="grid grid-cols-2 gap-8 text-sm sm:grid-cols-3">
           <div className="flex flex-col gap-2">
             <span className="font-medium text-foreground">{t("footer.product")}</span>
-            <Link className="text-muted-foreground hover:text-foreground" href="/generate">
+            <Link className="inline-flex min-h-10 items-center text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-amber-300" href="/generate">
               {t("nav.generate")}
             </Link>
-            <Link className="text-muted-foreground hover:text-foreground" href="/explore">
+            <Link className="inline-flex min-h-10 items-center text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-amber-300" href="/explore">
               {t("nav.explore")}
             </Link>
-            <Link className="text-muted-foreground hover:text-foreground" href="/assets">
+            <Link className="inline-flex min-h-10 items-center text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-amber-300" href="/assets">
               {t("nav.assets")}
             </Link>
           </div>
           <div className="flex flex-col gap-2">
             <span className="font-medium text-foreground">{t("footer.business")}</span>
-            <Link className="text-muted-foreground hover:text-foreground" href="/pricing">
+            <Link className="inline-flex min-h-10 items-center text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-amber-300" href="/pricing">
               {t("nav.pricing")}
             </Link>
-            <Link className="text-muted-foreground hover:text-foreground" href="/about">
+            <Link className="inline-flex min-h-10 items-center text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-amber-300" href="/about">
               {t("nav.about")}
             </Link>
-            <Link className="text-muted-foreground hover:text-foreground" href="/changelog">
+            <Link className="inline-flex min-h-10 items-center text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-amber-300" href="/changelog">
               {t("nav.changelog")}
             </Link>
           </div>
           <div className="flex flex-col gap-2">
             <span className="font-medium text-foreground">{t("footer.support")}</span>
-            <Link className="text-muted-foreground hover:text-foreground" href="/login">
+            <Link className="inline-flex min-h-10 items-center text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-amber-300" href="/login">
               {t("nav.login")}
             </Link>
             <a
-              className="text-muted-foreground hover:text-foreground"
+              className="inline-flex min-h-10 items-center text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-amber-300"
               href="mailto:support@coverfast.app"
             >
-              support@coverfast.app
+              <span className="break-all">support@coverfast.app</span>
             </a>
           </div>
         </div>

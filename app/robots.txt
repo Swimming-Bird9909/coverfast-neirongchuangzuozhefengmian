@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /checkout
+Disallow: /assets
+
+Sitemap: https://coverfast.wezzik.app/sitemap.xml
